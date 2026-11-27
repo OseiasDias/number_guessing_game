@@ -44,9 +44,9 @@ SET default_tablespace = '';
 
 SET default_table_access_method = heap;  
 
---
+--   
 -- Name: users; Type: TABLE; Schema: public; Owner: freecodecamp
---
+--  
 
 CREATE TABLE public.users (
     user_id integer NOT NULL,
