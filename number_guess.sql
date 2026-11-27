@@ -54,10 +54,10 @@ CREATE TABLE public.users (
     games_played integer DEFAULT 0 NOT NULL,  
     best_game integer 
 );
-
+  
 
 ALTER TABLE public.users OWNER TO freecodecamp;
-
+ 
 --
 -- Name: users_user_id_seq; Type: SEQUENCE; Schema: public; Owner: freecodecamp
 --
